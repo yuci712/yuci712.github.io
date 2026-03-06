@@ -302,7 +302,7 @@ articles:
     line_height: 1.8 # Line height - 增加行高，减少视觉疲劳
     image_border_radius: 12px # image border radius - 稍微减小圆角，更现代
     image_alignment: center # image alignment. left, center
-    image_caption: false # 关闭图片说明，保持简洁
+    image_caption: true # 显示图片说明
     link_icon: true # Whether to display link icon
     delete_mask: false # Add mask effect to <del> tags, hiding content by default and revealing on hover
     title_alignment: center # Title alignment. left, center - 标题居中更美观
